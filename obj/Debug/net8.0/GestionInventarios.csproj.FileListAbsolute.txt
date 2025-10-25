@@ -1,0 +1,14 @@
+/home/Coder/RiderProjects/GestionInventarios/bin/Debug/net8.0/GestionInventarios
+/home/Coder/RiderProjects/GestionInventarios/bin/Debug/net8.0/GestionInventarios.deps.json
+/home/Coder/RiderProjects/GestionInventarios/bin/Debug/net8.0/GestionInventarios.runtimeconfig.json
+/home/Coder/RiderProjects/GestionInventarios/bin/Debug/net8.0/GestionInventarios.dll
+/home/Coder/RiderProjects/GestionInventarios/bin/Debug/net8.0/GestionInventarios.pdb
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.GeneratedMSBuildEditorConfig.editorconfig
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.AssemblyInfoInputs.cache
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.AssemblyInfo.cs
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.csproj.CoreCompileInputs.cache
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.dll
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/refint/GestionInventarios.dll
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.pdb
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/GestionInventarios.genruntimeconfig.cache
+/home/Coder/RiderProjects/GestionInventarios/obj/Debug/net8.0/ref/GestionInventarios.dll
